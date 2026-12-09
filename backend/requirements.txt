@@ -1,0 +1,13 @@
+
+fastapi
+uvicorn[standard]
+python-dotenv
+pymupdf
+python-docx
+python-multipart
+nltk
+scikit-learn
+torch
+sentence-transformers
+transformers
+google-genai
